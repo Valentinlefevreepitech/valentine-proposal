@@ -6,7 +6,9 @@
       "Bash(npm install:*)",
       "Bash(npm run dev)",
       "Bash(git push:*)",
-      "Bash(gh run list:*)"
+      "Bash(gh run list:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
     ]
   }
 }
