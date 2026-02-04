@@ -1,7 +1,7 @@
 {
   "name": "valentine-",
   "version": "1.0.0",
-  "description": "Site pour demander à Charlotte d'être ma Valentine",
+  "description": "Site pour demander à Rebeka d'être ma Valentine",
   "type": "module",
   "scripts": {
     "dev": "vite",

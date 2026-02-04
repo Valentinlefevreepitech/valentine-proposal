@@ -134,13 +134,13 @@ function App() {
             />
             <span className="heart-between">❤️</span>
             <img
-              src={import.meta.env.BASE_URL + "charlotte.jpg"}
-              alt="Charlotte"
+              src={import.meta.env.BASE_URL + "rebeka.jpg"}
+              alt="Rebeka"
               className="profile-img"
             />
           </div>
 
-          <h1 className="title">Charlotte</h1>
+          <h1 className="title">Rebeka</h1>
           <h2 className="question">Veux-tu être ma Valentine ? 💕</h2>
 
           <div className="buttons-container">
@@ -184,8 +184,8 @@ function App() {
             />
             <span className="heart-between big">❤️</span>
             <img
-              src={import.meta.env.BASE_URL + "charlotte.jpg"}
-              alt="Charlotte"
+              src={import.meta.env.BASE_URL + "rebeka.jpg"}
+              alt="Rebeka"
               className="profile-img"
             />
           </div>
